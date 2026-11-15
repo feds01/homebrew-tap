@@ -1,25 +1,25 @@
 class Zenith < Formula
   desc "An architecture linter for monorepos"
   homepage "https://github.com/feds01/zenith"
-  version "0.7.0"
+  version "0.8.1"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/feds01/zenith/releases/download/v0.7.0/zenith-aarch64-apple-darwin.tar.xz"
-      sha256 "52fcab94c11fa690f3aa7170e27ce8ca23e6c046e409f319e049eb0f17ea0d03"
+      url "https://github.com/feds01/zenith/releases/download/v0.8.1/zenith-aarch64-apple-darwin.tar.xz"
+      sha256 "66aba3b657affba954e54ed365ae95beb163e58f5967a2eb1b40286f99586b3e"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/feds01/zenith/releases/download/v0.7.0/zenith-x86_64-apple-darwin.tar.xz"
-      sha256 "1f8efa840f92a752dad480bebd4b70fe359af2e546b31d46f25741b9492fdbe5"
+      url "https://github.com/feds01/zenith/releases/download/v0.8.1/zenith-x86_64-apple-darwin.tar.xz"
+      sha256 "d7741d8f1217e88a0dea511a5f9255c73bad1d2a129d4cb9fc2cd61322067a73"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/feds01/zenith/releases/download/v0.7.0/zenith-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "b2b476f81136ceca4dab395eaba489734439e1e6989d7f7b2da8b1f66675b2cc"
+      url "https://github.com/feds01/zenith/releases/download/v0.8.1/zenith-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "f96786caa204cab97c86bf107de34bcab5f5503c91dd3a9f0899478549bb2db0"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/feds01/zenith/releases/download/v0.7.0/zenith-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "34f0dd4014c85295ef41b6302576d8497d3b479935bbeb4cc343519fa9a9f243"
+      url "https://github.com/feds01/zenith/releases/download/v0.8.1/zenith-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "49cd84e2df90234b971feef8f10b89ff7d2d3dbf6cb82ae39d69057ae7a942d5"
     end
   end
   license "MIT"
