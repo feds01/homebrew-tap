@@ -1,25 +1,25 @@
 class Bracketlint < Formula
   desc "A linter and formatter for Django, Jinja, Liquid, Nunjucks and Twig templates"
-  homepage "https://github.com/feds01/bracketlint"
-  version "0.3.0"
+  homepage "https://feds01.github.io/bracketlint/"
+  version "0.4.0"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/feds01/bracketlint/releases/download/v0.3.0/bracketlint-aarch64-apple-darwin.tar.xz"
-      sha256 "80ad723589670f6768056993a6bded9e3d3c9b29c999cb7255c564d01d50431d"
+      url "https://github.com/feds01/bracketlint/releases/download/v0.4.0/bracketlint-aarch64-apple-darwin.tar.xz"
+      sha256 "a9adcae4832e6881fc270ac74ae810c775002d3779eca5227e13ef52d815bb94"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/feds01/bracketlint/releases/download/v0.3.0/bracketlint-x86_64-apple-darwin.tar.xz"
-      sha256 "0a763108bcee09da8d50157a3d08df6186c2119eda4046002b9385520281ad6a"
+      url "https://github.com/feds01/bracketlint/releases/download/v0.4.0/bracketlint-x86_64-apple-darwin.tar.xz"
+      sha256 "ff429104298f6152cf6e233e25249433d1e8a3a8922e9e2e8fa23698b900dda2"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/feds01/bracketlint/releases/download/v0.3.0/bracketlint-aarch64-unknown-linux-musl.tar.xz"
-      sha256 "9e05644b7d6248bc7675278046807f3b64d1747dc5f39524d3e64fa6dd692422"
+      url "https://github.com/feds01/bracketlint/releases/download/v0.4.0/bracketlint-aarch64-unknown-linux-musl.tar.xz"
+      sha256 "2ff54da6431d524874f7d04086811714cdf4cb78ea45ec55ac2db5448d214cf6"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/feds01/bracketlint/releases/download/v0.3.0/bracketlint-x86_64-unknown-linux-musl.tar.xz"
-      sha256 "e0ab465aba507f110f92fcd8d2bb07bd3b08e4d1a9ea60d2eae257f1df1d815b"
+      url "https://github.com/feds01/bracketlint/releases/download/v0.4.0/bracketlint-x86_64-unknown-linux-musl.tar.xz"
+      sha256 "702c5afd412d9e4e88b646584b5b24c4d8346e82f09c9d8f3f2bc85dac1289bb"
     end
   end
   license "MIT"
