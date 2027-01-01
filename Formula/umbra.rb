@@ -5,23 +5,23 @@ class Umbra < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/feds01/umbra/releases/download/v0.2.0/umbra-0.2.0-darwin-arm64.tar.gz"
-      sha256 "8733cb6582693422dcc2d16b8c3817ad007ce14fd74e0ed3c1b94192b6985cbf"
+      url "https://github.com/feds01/umbra/releases/download/v0.3.0/umbra-0.3.0-darwin-arm64.tar.gz"
+      sha256 "a157d15bdb1fe17829a1bd2cbbd5e7be18c074e16958e19a45ecc0cdc5922701"
     end
     on_intel do
-      url "https://github.com/feds01/umbra/releases/download/v0.2.0/umbra-0.2.0-darwin-amd64.tar.gz"
-      sha256 "d88dd295737994c7a2a5384df970e36a7bbed14cb4e442c502863ab0d0adb6c0"
+      url "https://github.com/feds01/umbra/releases/download/v0.3.0/umbra-0.3.0-darwin-amd64.tar.gz"
+      sha256 "f187e8f30362f1ac1d324bc3d39c33b662483e3f5db0a51af99c5b66f9b332c5"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/feds01/umbra/releases/download/v0.2.0/umbra-0.2.0-linux-arm64.tar.gz"
-      sha256 "a2d77872b65600bdb0e6eb95415149fddb790ed2a8d32382eb88656589e335ab"
+      url "https://github.com/feds01/umbra/releases/download/v0.3.0/umbra-0.3.0-linux-arm64.tar.gz"
+      sha256 "228b14dce97a462bf2268c2729803a17c9b732c6fe570cfbc58834225f162a04"
     end
     on_intel do
-      url "https://github.com/feds01/umbra/releases/download/v0.2.0/umbra-0.2.0-linux-amd64.tar.gz"
-      sha256 "77483adcccb0d5f7442b986eda9402df215267f55e229e476c380c4bc84d156b"
+      url "https://github.com/feds01/umbra/releases/download/v0.3.0/umbra-0.3.0-linux-amd64.tar.gz"
+      sha256 "fe63f6ee66a6bbb37b4fdae8637df01cbc45201d40ba293693712a75ed963d5b"
     end
   end
 
